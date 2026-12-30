@@ -1,0 +1,9 @@
+{
+  "plugins": {
+    "lazy.nvim": {
+      "rev": "bd97f99410c0297f142a22fed82620876ac78a49",
+      "src": "https://github.com/folke/lazy.nvim",
+      "version": ">=0.0.0"
+    }
+  }
+}

@@ -1,5 +1,3 @@
-vim.g.mapleader = ' '
-
 -- Movement
 vim.keymap.set('n', '<C-h>', '<C-W>h')
 vim.keymap.set('n', '<C-j>', '<C-W>j')
@@ -8,6 +6,7 @@ vim.keymap.set('n', '<C-l>', '<C-W>l')
 
 -- F keys
 vim.keymap.set('n', '<F1>', '<Cmd>NvimTreeToggle<cr>')
+vim.keymap.set('n', '<F2>', '<Cmd>TagbarToggle<cr>')
 vim.keymap.set('n', '<F3>', '<Cmd>bp<cr>')
 vim.keymap.set('n', '<F4>', '<Cmd>bn<cr>')
 

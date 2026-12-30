@@ -11,7 +11,12 @@ function ifExistsSource
 ##
 #
 #
-function cdl
-{
-    builtin cd "$1" && ls
+#function cdl
+#{
+#    builtin cd "$1" && ls
+#}
+function cdl {
+    builtin cd "$@" || return
+
+    [[ $- == *i* ]] && ls
 }

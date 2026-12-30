@@ -9,7 +9,7 @@ export PATH
 #colours
 export PS1='\[\e[92m\]\u@\h: \[\e[31m\]\W\[\e[0m\]> '
 export LS_COLORS='rs=00:no=33:fi=93:di=92:ln=01;36:pi=30;43:ex=95:or=91:tw=35:ow=01;35:st=103:su=00:sg=00'
-export TERM=xterm-256color
+#export TERM=xterm-256color
 export GIT_EDITOR=nvim
 
 #required dependencies
@@ -45,3 +45,7 @@ export MANPAGER='less -s -M +Gg'
 umask 022
 #export PS1="$(prompter)"
 PROMPT_COMMAND=prompter
+
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
